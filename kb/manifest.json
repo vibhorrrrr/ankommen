@@ -1,0 +1,285 @@
+[
+  {
+    "id": "marburg-anmeldung",
+    "title": "Wohnung – Anmeldung (Stadt Marburg)",
+    "publisher": "Universitätsstadt Marburg",
+    "url": "https://www.marburg.de/buergerservice/dienstleistungen/wohnung-anmeldung-900000582-0.html?myMedium=1",
+    "topics": [
+      "anmeldung"
+    ],
+    "sha256": "1496a8f2554edba20562098924ca65170aa4a16143b72476ee8b101893e90a74",
+    "chars": 2824,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "marburg-anmeldung-online",
+    "title": "Wohnung anmelden (Stadt Marburg)",
+    "publisher": "Universitätsstadt Marburg",
+    "url": "https://www.marburg.de/portal/seiten/wohnung-anmelden-900003713-23001.html",
+    "topics": [
+      "anmeldung"
+    ],
+    "sha256": "59a2600439e55ce2ee0a18964e7dde26bdd3014776c33d38ae9606ef7b24bddd",
+    "chars": 5062,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "marburg-wohnungsgeber",
+    "title": "Wohnungsgeberbestätigung (Stadt Marburg)",
+    "publisher": "Universitätsstadt Marburg",
+    "url": "https://www.marburg.de/buergerservice/dienstleistungen/wohnungsgeberbestaetigung-900000512-0.html?myMedium=1",
+    "topics": [
+      "anmeldung"
+    ],
+    "sha256": "4c1860f563d69e178e503700d83d13e0223b31e1dd66f7f5da3ee28014878748",
+    "chars": 639,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "marburg-stadtbuero",
+    "title": "Stadtbüro Marburg",
+    "publisher": "Universitätsstadt Marburg",
+    "url": "https://www.marburg.de/portal/seiten/stadtbuero-marburg-900002946-23001.html",
+    "topics": [
+      "anmeldung",
+      "offices"
+    ],
+    "sha256": "23b4cfca2d3721918183e7d17949e78343361c26dcfae80aca75a607d320d4f1",
+    "chars": 3297,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "bmg-17",
+    "title": "Bundesmeldegesetz § 17 (Anmeldung, Abmeldung)",
+    "publisher": "Bundesamt für Justiz",
+    "url": "https://www.gesetze-im-internet.de/bmg/__17.html",
+    "topics": [
+      "anmeldung",
+      "law"
+    ],
+    "sha256": "da54c9b9acfb20ca28cda84882d75683bf03b352c2a9b701effa2b965f44ba77",
+    "chars": 1163,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "bmg-19",
+    "title": "Bundesmeldegesetz § 19 (Mitwirkung des Wohnungsgebers)",
+    "publisher": "Bundesamt für Justiz",
+    "url": "https://www.gesetze-im-internet.de/bmg/__19.html",
+    "topics": [
+      "anmeldung",
+      "law"
+    ],
+    "sha256": "9e77d6b89795545e82e63cbcaed5a7739df1017dee17bc3cd550aab74748a209",
+    "chars": 2113,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "bzst-idnr",
+    "title": "Steuerliche Identifikationsnummer",
+    "publisher": "Bundeszentralamt für Steuern",
+    "url": "https://www.bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/steuerlicheidentifikationsnummer_node.html",
+    "topics": [
+      "tax-id"
+    ],
+    "sha256": "f725c24bbcb4051391f8b5134adaba60cf8586ad7e3ba0a7ffa2f591f3ed68e1",
+    "chars": 5636,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "bzst-idnr-faq",
+    "title": "Steuerliche Identifikationsnummer – Fragen und Antworten",
+    "publisher": "Bundeszentralamt für Steuern",
+    "url": "https://www.bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/FAQ/faq_node.html",
+    "topics": [
+      "tax-id"
+    ],
+    "sha256": "61dca2211bfbbadb9791b15b7a300db54dd239ac24e9d83b6b2fae037c6aa6e4",
+    "chars": 4053,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "marburg-abh",
+    "title": "Ausländerbehörde (Stadt Marburg)",
+    "publisher": "Universitätsstadt Marburg",
+    "url": "https://www.marburg.de/portal/seiten/auslaenderbehoerde-900003781-23001.html",
+    "topics": [
+      "residence",
+      "offices"
+    ],
+    "sha256": "fa20c78542638889448dc745f4b9383211c884036cc47ac2c2e28614738fe7cd",
+    "chars": 9394,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "marburg-abh-studium",
+    "title": "Aufenthaltserlaubnis zum Studium – Erteilung (Stadt Marburg)",
+    "publisher": "Universitätsstadt Marburg",
+    "url": "https://www.marburg.de/buergerservice/dienstleistungen/aufenthaltserlaubnis-zum-zweck-der-ausbildung-erteilung-zur-studienvorbereitung-und-zum-studium-900000048-0.html?myMedium=1",
+    "topics": [
+      "residence"
+    ],
+    "sha256": "87d4ac9b10da5ac38d0283b00c7a61f30c32e6890160fcf26f1938d1fa4332dd",
+    "chars": 1631,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "marburg-abh-verlaengerung",
+    "title": "Verlängerung der Aufenthaltserlaubnis zum Studium (Stadt Marburg)",
+    "publisher": "Universitätsstadt Marburg",
+    "url": "https://www.marburg.de/buergerservice/dienstleistungen/verlaengerung-der-aufenthaltserlaubnis-zur-studienvorbereitung-und-zum-studium-beantragen-900000661-0.html?myMedium=1",
+    "topics": [
+      "residence"
+    ],
+    "sha256": "74c7b8bc66695c159836b7c1127fc563f789251c138637f072c5e2bf0c9ecccd",
+    "chars": 1741,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "marburg-abh-merkblatt-16b",
+    "title": "Informationsblatt Studierende § 16b AufenthG (Ausländerbehörde Marburg)",
+    "publisher": "Universitätsstadt Marburg / Philipps-Universität Marburg",
+    "url": "https://www.uni-marburg.de/de/studium/service/zas/careerservice/pdf/2024_abh_informationsblatt_studierende_16_b_aufenthg.pdf",
+    "topics": [
+      "residence",
+      "work"
+    ],
+    "sha256": "5cc45c440d07339832b247426b9422ee873307fcf1890ece9af66f6f51bd86c6",
+    "chars": 5079,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "marburg-info-auslaendische-studierende",
+    "title": "Informationen für ausländische Studierende (Stadt Marburg)",
+    "publisher": "Universitätsstadt Marburg",
+    "url": "https://www.marburg.de/medien/dokumente/informationen_fuer_auslaendische_studierende.pdf",
+    "topics": [
+      "residence"
+    ],
+    "sha256": "cb04044f7233e60d1468e85d68c109c89ae47f462cd37b9dd75960c7f76ce2cb",
+    "chars": 5768,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "aufenthg-16b",
+    "title": "Aufenthaltsgesetz § 16b (Studium)",
+    "publisher": "Bundesamt für Justiz",
+    "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html",
+    "topics": [
+      "residence",
+      "work",
+      "law"
+    ],
+    "sha256": "61fc702037c5cbe52eba871ad55019b6eb0f6dbf23d8897b5ff01d573adfe662",
+    "chars": 5381,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "umr-work",
+    "title": "Work and residency (Career Service)",
+    "publisher": "Philipps-Universität Marburg",
+    "url": "https://www.uni-marburg.de/en/studying/consultation-services/career-service/work-and-residency",
+    "topics": [
+      "work"
+    ],
+    "sha256": "c47f82318eafe33408d90b09f65b3dc385e2f6ff69498c7324ec63c454ac0951",
+    "chars": 10195,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "umr-insurance",
+    "title": "(Health) Insurance – First steps in Marburg",
+    "publisher": "Philipps-Universität Marburg",
+    "url": "https://www.uni-marburg.de/en/studying/before-studying/get-started/insurance",
+    "topics": [
+      "health"
+    ],
+    "sha256": "b12c5600c9d54de3cb515f59c00fca45a56e5ca2bb5c7e96e1117fdc830e6e7b",
+    "chars": 5484,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "umr-kkv",
+    "title": "Proof of health insurance",
+    "publisher": "Philipps-Universität Marburg",
+    "url": "https://www.uni-marburg.de/en/studying/admissions/formalities-fees/kkv-en",
+    "topics": [
+      "health"
+    ],
+    "sha256": "3f02b11a66ddc94731c0325940cac02b4dc4b8d92f26a92931e685432faa3e04",
+    "chars": 4442,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "rundfunk-factsheet",
+    "title": "Factsheet Semesterbeginn (Rundfunkbeitrag)",
+    "publisher": "ARD ZDF Deutschlandradio Beitragsservice",
+    "url": "https://www.rundfunkbeitrag.de/pxy/assets/a54c60401a6b935ded839d70f040022b256b2d43/Factsheet%20Semesterbeginn.pdf",
+    "topics": [
+      "rundfunk"
+    ],
+    "sha256": "055681b447cc5dc7a468d7d6996cb8f5d7edab2e65ec82466f818a00a445baab",
+    "chars": 2170,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "wogg-20",
+    "title": "Wohngeldgesetz § 20 (Ausschluss vom Wohngeld)",
+    "publisher": "Bundesamt für Justiz",
+    "url": "https://www.gesetze-im-internet.de/wogg/__20.html",
+    "topics": [
+      "wohngeld",
+      "law"
+    ],
+    "sha256": "6251e4db56dbcca9ca6c4454f497e487f33f155dc7f5e1635f418fad312aeaec",
+    "chars": 693,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "dsw-wohngeld",
+    "title": "Wohngeld für Studierende",
+    "publisher": "Deutsches Studierendenwerk",
+    "url": "https://studierendenwerke.de/themen/finanzierungsmoeglichkeiten/wohngeld",
+    "topics": [
+      "wohngeld"
+    ],
+    "sha256": "925c62bd3acfbec86ed5d4e131d84494458c8fdd8f08d4b406be0570ad3d8b9b",
+    "chars": 2150,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "umr-handbook-5",
+    "title": "Welcome Centre handbook, chapter 5",
+    "publisher": "Philipps-Universität Marburg",
+    "url": "https://www.uni-marburg.de/de/international/aus-dem-ausland/welcome-support-services/welcome-centre/handbuch/kapitel5.pdf",
+    "topics": [
+      "residence",
+      "anmeldung",
+      "health"
+    ],
+    "sha256": "7f1cf9f7fd663968c23f4e7b02f61beffd0f3dffaa6cacf47367470ec9ea4717",
+    "chars": 20970,
+    "fetched": "2026-12-23",
+    "checked": "2026-12-23"
+  }
+]

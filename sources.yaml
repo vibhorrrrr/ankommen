@@ -1,0 +1,107 @@
+# Official sources only: government, city, university and public bodies.
+# Each one is fetched into kb/<id>.txt; answers cite sentences from these snapshots.
+- id: marburg-anmeldung
+  title: Wohnung – Anmeldung (Stadt Marburg)
+  publisher: Universitätsstadt Marburg
+  url: https://www.marburg.de/buergerservice/dienstleistungen/wohnung-anmeldung-900000582-0.html?myMedium=1
+  topics: [anmeldung]
+- id: marburg-anmeldung-online
+  title: Wohnung anmelden (Stadt Marburg)
+  publisher: Universitätsstadt Marburg
+  url: https://www.marburg.de/portal/seiten/wohnung-anmelden-900003713-23001.html
+  topics: [anmeldung]
+- id: marburg-wohnungsgeber
+  title: Wohnungsgeberbestätigung (Stadt Marburg)
+  publisher: Universitätsstadt Marburg
+  url: https://www.marburg.de/buergerservice/dienstleistungen/wohnungsgeberbestaetigung-900000512-0.html?myMedium=1
+  topics: [anmeldung]
+- id: marburg-stadtbuero
+  title: Stadtbüro Marburg
+  publisher: Universitätsstadt Marburg
+  url: https://www.marburg.de/portal/seiten/stadtbuero-marburg-900002946-23001.html
+  topics: [anmeldung, offices]
+- id: bmg-17
+  title: Bundesmeldegesetz § 17 (Anmeldung, Abmeldung)
+  publisher: Bundesamt für Justiz
+  url: https://www.gesetze-im-internet.de/bmg/__17.html
+  topics: [anmeldung, law]
+- id: bmg-19
+  title: Bundesmeldegesetz § 19 (Mitwirkung des Wohnungsgebers)
+  publisher: Bundesamt für Justiz
+  url: https://www.gesetze-im-internet.de/bmg/__19.html
+  topics: [anmeldung, law]
+- id: bzst-idnr
+  title: Steuerliche Identifikationsnummer
+  publisher: Bundeszentralamt für Steuern
+  url: https://www.bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/steuerlicheidentifikationsnummer_node.html
+  topics: [tax-id]
+- id: bzst-idnr-faq
+  title: Steuerliche Identifikationsnummer – Fragen und Antworten
+  publisher: Bundeszentralamt für Steuern
+  url: https://www.bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/FAQ/faq_node.html
+  topics: [tax-id]
+- id: marburg-abh
+  title: Ausländerbehörde (Stadt Marburg)
+  publisher: Universitätsstadt Marburg
+  url: https://www.marburg.de/portal/seiten/auslaenderbehoerde-900003781-23001.html
+  topics: [residence, offices]
+- id: marburg-abh-studium
+  title: Aufenthaltserlaubnis zum Studium – Erteilung (Stadt Marburg)
+  publisher: Universitätsstadt Marburg
+  url: https://www.marburg.de/buergerservice/dienstleistungen/aufenthaltserlaubnis-zum-zweck-der-ausbildung-erteilung-zur-studienvorbereitung-und-zum-studium-900000048-0.html?myMedium=1
+  topics: [residence]
+- id: marburg-abh-verlaengerung
+  title: Verlängerung der Aufenthaltserlaubnis zum Studium (Stadt Marburg)
+  publisher: Universitätsstadt Marburg
+  url: https://www.marburg.de/buergerservice/dienstleistungen/verlaengerung-der-aufenthaltserlaubnis-zur-studienvorbereitung-und-zum-studium-beantragen-900000661-0.html?myMedium=1
+  topics: [residence]
+- id: marburg-abh-merkblatt-16b
+  title: Informationsblatt Studierende § 16b AufenthG (Ausländerbehörde Marburg)
+  publisher: Universitätsstadt Marburg / Philipps-Universität Marburg
+  url: https://www.uni-marburg.de/de/studium/service/zas/careerservice/pdf/2024_abh_informationsblatt_studierende_16_b_aufenthg.pdf
+  topics: [residence, work]
+- id: marburg-info-auslaendische-studierende
+  title: Informationen für ausländische Studierende (Stadt Marburg)
+  publisher: Universitätsstadt Marburg
+  url: https://www.marburg.de/medien/dokumente/informationen_fuer_auslaendische_studierende.pdf
+  topics: [residence]
+- id: aufenthg-16b
+  title: Aufenthaltsgesetz § 16b (Studium)
+  publisher: Bundesamt für Justiz
+  url: https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html
+  topics: [residence, work, law]
+- id: umr-work
+  title: Work and residency (Career Service)
+  publisher: Philipps-Universität Marburg
+  url: https://www.uni-marburg.de/en/studying/consultation-services/career-service/work-and-residency
+  topics: [work]
+- id: umr-insurance
+  title: (Health) Insurance – First steps in Marburg
+  publisher: Philipps-Universität Marburg
+  url: https://www.uni-marburg.de/en/studying/before-studying/get-started/insurance
+  topics: [health]
+- id: umr-kkv
+  title: Proof of health insurance
+  publisher: Philipps-Universität Marburg
+  url: https://www.uni-marburg.de/en/studying/admissions/formalities-fees/kkv-en
+  topics: [health]
+- id: rundfunk-factsheet
+  title: Factsheet Semesterbeginn (Rundfunkbeitrag)
+  publisher: ARD ZDF Deutschlandradio Beitragsservice
+  url: https://www.rundfunkbeitrag.de/pxy/assets/a54c60401a6b935ded839d70f040022b256b2d43/Factsheet%20Semesterbeginn.pdf
+  topics: [rundfunk]
+- id: wogg-20
+  title: Wohngeldgesetz § 20 (Ausschluss vom Wohngeld)
+  publisher: Bundesamt für Justiz
+  url: https://www.gesetze-im-internet.de/wogg/__20.html
+  topics: [wohngeld, law]
+- id: dsw-wohngeld
+  title: Wohngeld für Studierende
+  publisher: Deutsches Studierendenwerk
+  url: https://studierendenwerke.de/themen/finanzierungsmoeglichkeiten/wohngeld
+  topics: [wohngeld]
+- id: umr-handbook-5
+  title: Welcome Centre handbook, chapter 5
+  publisher: Philipps-Universität Marburg
+  url: https://www.uni-marburg.de/de/international/aus-dem-ausland/welcome-support-services/welcome-centre/handbuch/kapitel5.pdf
+  topics: [residence, anmeldung, health]
