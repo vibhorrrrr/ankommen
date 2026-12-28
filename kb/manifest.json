@@ -10,7 +10,7 @@
     "sha256": "1496a8f2554edba20562098924ca65170aa4a16143b72476ee8b101893e90a74",
     "chars": 2824,
     "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "checked": "2026-12-28"
   },
   {
     "id": "marburg-anmeldung-online",
@@ -20,10 +20,10 @@
     "topics": [
       "anmeldung"
     ],
-    "sha256": "59a2600439e55ce2ee0a18964e7dde26bdd3014776c33d38ae9606ef7b24bddd",
-    "chars": 5062,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "6be241de51670eacb6e957aeadd79db94ae36a93f15ddea8a1908ab59b5dbd22",
+    "chars": 4964,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "marburg-wohnungsgeber",
@@ -36,7 +36,7 @@
     "sha256": "4c1860f563d69e178e503700d83d13e0223b31e1dd66f7f5da3ee28014878748",
     "chars": 639,
     "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "checked": "2026-12-28"
   },
   {
     "id": "marburg-stadtbuero",
@@ -47,10 +47,10 @@
       "anmeldung",
       "offices"
     ],
-    "sha256": "23b4cfca2d3721918183e7d17949e78343361c26dcfae80aca75a607d320d4f1",
-    "chars": 3297,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "fead004b5f767a471a8011548c094f095179749aba2cde0be2365e62b611506d",
+    "chars": 3400,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "bmg-17",
@@ -88,10 +88,10 @@
     "topics": [
       "tax-id"
     ],
-    "sha256": "f725c24bbcb4051391f8b5134adaba60cf8586ad7e3ba0a7ffa2f591f3ed68e1",
-    "chars": 5636,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "3b0c690a2f6ca1c7f26aae6318e0e1d69b8cc359bc14e64a17bb9b1d4bc8f122",
+    "chars": 5035,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "bzst-idnr-faq",
@@ -101,10 +101,10 @@
     "topics": [
       "tax-id"
     ],
-    "sha256": "61dca2211bfbbadb9791b15b7a300db54dd239ac24e9d83b6b2fae037c6aa6e4",
-    "chars": 4053,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "0abf237e2ecf01cc3164e905aaf8b51613efeb3e9686f436352f72d18bca59ce",
+    "chars": 4048,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "marburg-abh",
@@ -115,10 +115,10 @@
       "residence",
       "offices"
     ],
-    "sha256": "fa20c78542638889448dc745f4b9383211c884036cc47ac2c2e28614738fe7cd",
-    "chars": 9394,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "a256e2746803aa01f3d179bfa2791b662db76ca2ef1eb95ea9d42f1a7b96a150",
+    "chars": 6521,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "marburg-abh-studium",
@@ -128,10 +128,10 @@
     "topics": [
       "residence"
     ],
-    "sha256": "87d4ac9b10da5ac38d0283b00c7a61f30c32e6890160fcf26f1938d1fa4332dd",
-    "chars": 1631,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "39af5822ff308a70f4354b28955f7665ba2539630c686846a56626b237dccf86",
+    "chars": 6265,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "marburg-abh-verlaengerung",
@@ -141,10 +141,10 @@
     "topics": [
       "residence"
     ],
-    "sha256": "74c7b8bc66695c159836b7c1127fc563f789251c138637f072c5e2bf0c9ecccd",
-    "chars": 1741,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "528b904d6a465b828a9e4e400afa1c96911042013a466c7a8a95bc2b5aa705fa",
+    "chars": 5569,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "marburg-abh-merkblatt-16b",
@@ -158,7 +158,7 @@
     "sha256": "5cc45c440d07339832b247426b9422ee873307fcf1890ece9af66f6f51bd86c6",
     "chars": 5079,
     "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "checked": "2026-12-28"
   },
   {
     "id": "marburg-info-auslaendische-studierende",
@@ -171,7 +171,7 @@
     "sha256": "cb04044f7233e60d1468e85d68c109c89ae47f462cd37b9dd75960c7f76ce2cb",
     "chars": 5768,
     "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "checked": "2026-12-28"
   },
   {
     "id": "aufenthg-16b",
@@ -196,10 +196,10 @@
     "topics": [
       "work"
     ],
-    "sha256": "c47f82318eafe33408d90b09f65b3dc385e2f6ff69498c7324ec63c454ac0951",
-    "chars": 10195,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "c5616bd821ad068d6ed0bf30edc484897d24cccdcddf39485f20876ff735000d",
+    "chars": 10114,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "umr-insurance",
@@ -209,10 +209,10 @@
     "topics": [
       "health"
     ],
-    "sha256": "b12c5600c9d54de3cb515f59c00fca45a56e5ca2bb5c7e96e1117fdc830e6e7b",
-    "chars": 5484,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "785cb8d69e6cc3d46742863ddaa3faff8661c93fa94f4f0be9a4765cb6dd8ac0",
+    "chars": 5132,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "umr-kkv",
@@ -222,10 +222,10 @@
     "topics": [
       "health"
     ],
-    "sha256": "3f02b11a66ddc94731c0325940cac02b4dc4b8d92f26a92931e685432faa3e04",
-    "chars": 4442,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "3ab0a059301f09cf5e670da35e52591e08e5de05f29119dc6af5acff8cace9f4",
+    "chars": 4426,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "rundfunk-factsheet",
@@ -238,7 +238,7 @@
     "sha256": "055681b447cc5dc7a468d7d6996cb8f5d7edab2e65ec82466f818a00a445baab",
     "chars": 2170,
     "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "checked": "2026-12-28"
   },
   {
     "id": "wogg-20",
@@ -262,10 +262,10 @@
     "topics": [
       "wohngeld"
     ],
-    "sha256": "925c62bd3acfbec86ed5d4e131d84494458c8fdd8f08d4b406be0570ad3d8b9b",
-    "chars": 2150,
-    "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "sha256": "ea0036b1cd54c546dc0db060e31c7e06756434de4653d3417884ddb35332a939",
+    "chars": 2132,
+    "fetched": "2026-12-28",
+    "checked": "2026-12-28"
   },
   {
     "id": "umr-handbook-5",
@@ -280,6 +280,6 @@
     "sha256": "7f1cf9f7fd663968c23f4e7b02f61beffd0f3dffaa6cacf47367470ec9ea4717",
     "chars": 20970,
     "fetched": "2026-12-23",
-    "checked": "2026-12-23"
+    "checked": "2026-12-28"
   }
 ]
